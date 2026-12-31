@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "status": "review",
+  "summary": {
+    "transitions": 7,
+    "accepted": 4,
+    "review": 3
+  },
+  "transitions": [
+    {
+      "id": "alpha",
+      "action": "click",
+      "status": "accepted",
+      "reason": null,
+      "evidence": {
+        "same_origin": true,
+        "path_matches": true,
+        "hash_matches": true,
+        "query_absent": true,
+        "marker_unique": true,
+        "marker_matches": true
+      }
+    },
+    {
+      "id": "hash-summary",
+      "action": "click",
+      "status": "accepted",
+      "reason": null,
+      "evidence": {
+        "same_origin": true,
+        "path_matches": true,
+        "hash_matches": true,
+        "query_absent": true,
+        "marker_unique": true,
+        "marker_matches": true
+      }
+    },
+    {
+      "id": "back-alpha",
+      "action": "back",
+      "status": "accepted",
+      "reason": null,
+      "evidence": {
+        "same_origin": true,
+        "path_matches": true,
+        "hash_matches": true,
+        "query_absent": true,
+        "marker_unique": true,
+        "marker_matches": true
+      }
+    },
+    {
+      "id": "stale-view",
+      "action": "click",
+      "status": "review",
+      "reason": "url_or_view_expectation_not_met",
+      "evidence": {
+        "same_origin": true,
+        "path_matches": true,
+        "hash_matches": true,
+        "query_absent": true,
+        "marker_unique": true,
+        "marker_matches": false
+      }
+    },
+    {
+      "id": "delayed-view",
+      "action": "click",
+      "status": "accepted",
+      "reason": null,
+      "evidence": {
+        "same_origin": true,
+        "path_matches": true,
+        "hash_matches": true,
+        "query_absent": true,
+        "marker_unique": true,
+        "marker_matches": true
+      }
+    },
+    {
+      "id": "no-transition",
+      "action": "click",
+      "status": "review",
+      "reason": "url_or_view_expectation_not_met",
+      "evidence": {
+        "same_origin": true,
+        "path_matches": false,
+        "hash_matches": true,
+        "query_absent": true,
+        "marker_unique": true,
+        "marker_matches": false
+      }
+    },
+    {
+      "id": "missing-trigger",
+      "action": "click",
+      "status": "review",
+      "reason": "missing_or_ambiguous_trigger",
+      "evidence": null
+    }
+  ],
+  "scope": "Bounded same-page URL and explicit marker observations; no full-site or framework coverage claim."
+}

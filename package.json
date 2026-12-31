@@ -1,0 +1,17 @@
+{
+  "name": "browser-spa-route-evidence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Verify bounded single-page route transitions with explicit URL and content-marker evidence, preserving stale views, missing transitions and Back outcomes.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=tap tests/*.test.mjs",
+    "demo": "node run.mjs demo --out runs/demo"
+  },
+  "dependencies": {
+    "playwright-core": "1.62.1"
+  }
+}

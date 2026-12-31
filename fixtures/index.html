@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Original route fixture</title>
+<h1>Fictional instrument dashboard</h1>
+<nav><button id="alpha">Alpha view</button><button id="summary">Summary hash</button><button id="stale">Stale content</button><button id="slow">Delayed view</button><button id="silent">No transition</button></nav>
+<main id="view" data-view="home">Home fixture view</main>
+<script>
+const view=document.querySelector('#view');
+function paint(marker){view.dataset.view=marker;view.textContent=marker+' fixture view';}
+function fromURL(){paint(location.hash==='#summary'?'summary':location.pathname==='/alpha'?'alpha':location.pathname==='/slow'?'slow':'home');}
+document.querySelector('#alpha').onclick=()=>{history.pushState({},'', '/alpha');paint('alpha');};
+document.querySelector('#summary').onclick=()=>{history.pushState({},'', '#summary');paint('summary');};
+document.querySelector('#stale').onclick=()=>{history.pushState({},'', '/stale');};
+document.querySelector('#slow').onclick=()=>{history.pushState({},'', '/slow');setTimeout(()=>paint('slow'),100);};
+document.querySelector('#silent').onclick=()=>{};window.addEventListener('popstate',fromURL);fromURL();
+</script></html>

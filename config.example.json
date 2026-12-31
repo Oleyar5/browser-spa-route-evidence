@@ -1,0 +1,15 @@
+{
+  "url": "https://your-approved-fixture.example/",
+  "timeoutMs": 500,
+  "markerSelector": "#view",
+  "transitions": [
+    {
+      "id": "alpha",
+      "action": "click",
+      "selector": "#alpha",
+      "path": "/alpha",
+      "hash": "",
+      "view": "alpha"
+    }
+  ]
+}

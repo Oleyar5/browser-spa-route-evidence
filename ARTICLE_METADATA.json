@@ -1,0 +1,16 @@
+{
+  "title": "Verify SPA Routes with URL and Content Evidence",
+  "meta_title": "Verify SPA Routes with URL and Content Evidence",
+  "description": "Verify bounded single-page route transitions with explicit URL and content-marker evidence, preserving stale views, missing transitions and Back outcomes.",
+  "keywords": [
+    "browser spa route evidence",
+    "Playwright",
+    "browser automation",
+    "CDP"
+  ],
+  "slug": "browser-spa-route-evidence",
+  "author": "repository-owner",
+  "date": "2026-12-31",
+  "status": "draft",
+  "canonical_url": "https://github.com/Arritola92/browser-spa-route-evidence"
+}

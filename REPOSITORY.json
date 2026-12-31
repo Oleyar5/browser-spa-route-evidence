@@ -1,0 +1,10 @@
+{
+  "name": "browser-spa-route-evidence",
+  "description": "Verify bounded single-page route transitions with explicit URL and content-marker evidence, preserving stale views, missing transitions and Back outcomes.",
+  "topics": [
+    "playwright",
+    "browser-automation",
+    "nstdata"
+  ],
+  "language": "English"
+}
